@@ -1,7 +1,6 @@
 class Shguard < Formula
   desc "PreToolUse hook that blocks dangerous shell commands for AI coding agents"
   homepage "https://github.com/tsukasaI/shguard"
-  version "0.6.1"
   license "Apache-2.0"
 
   on_macos do
