@@ -1,7 +1,7 @@
 class Shguard < Formula
   desc "PreToolUse hook that blocks dangerous shell commands for AI coding agents"
   homepage "https://github.com/tsukasaI/shguard"
-  license "Apache-2.0"
+  license any_of: ["MIT", "Apache-2.0"]
 
   on_macos do
     if Hardware::CPU.arm?
